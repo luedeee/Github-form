@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up Form</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    form {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      max-width: 480px;
+      width: 100%;
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #007bff;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+      font-size: 14px;
+      color: #333;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: 0.3s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #007bff;
+      outline: none;
+      box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(to right, #007bff, #0056b3);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 20px;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: linear-gradient(to right, #0056b3, #003d80);
+    }
+
+    .inline-group {
+      display: flex;
+      align-items: center;
+      margin-top: 8px;
+    }
+
+    .inline-group input {
+      width: auto;
+      margin-right: 8px;
+    }
+
+  @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <form action="#" method="post">
+    <h2>Sign Up Form</h2>
+
+    <label for="firstname">First Name:</label>
+    <input type="text" id="firstname" name="firstname" required>
+
+    <label for="lastname">Last Name:</label>
+    <input type="text" id="lastname" name="lastname" required>
+
+    <label for="middlename">Middle Name (Optional):</label>
+    <input type="text" id="middlename" name="middlename">
+
+    <label for="contact">Contact Number:</label>
+    <input type="text" id="contact" name="contact" placeholder="e.g. 09123456789" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age" required>
+
+    <label>Gender:</label>
+    <div class="inline-group">
+      <input type="radio" id="female" name="gender" value="female" required>
+      <label for="female">Female</label>&nbsp;&nbsp;
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label>
+    </div>
+
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label for="address">Address:</label>
+    <textarea id="address" name="address" rows="3" required></textarea>
+
+    <label for="nationality">Nationality:</label>
+    <select id="nationality" name="nationality" required>
+      <option value="" disabled selected>-Select Nationality-</option>
+      <option value="filipino">Filipino</option>
+      <option value="other">Other</option>
+    </select>
+    
+    <label for="studentid">Student ID:</label>
+    <input type="text" id="studentid" name="studentid" required>
+
+    <label for="courseyear">Course/Year:</label>
+    <select id="courseyear" name="courseyear" required>
+      <option value="" disabled selected>-Select Course/Year-</option>
+      <option value="bsit1">BSIT - 1st Year</option>
+      <option value="bscs1">BSCS - 1st Year</option>
+    </select>
+
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+
+    <label for="confirmpassword">Confirm Password:</label>
+    <input type="password" id="confirmpassword" name="confirmpassword" required>
+
+    <div class="inline-group">
+      <input type="checkbox" id="terms" name="terms" required>
+      <label for="terms">I agree to the Terms & Conditions</label>
+    </div>
+
+    <button type="submit">Sign Up</button>
+  </form>
+
+</body>
+</html>
